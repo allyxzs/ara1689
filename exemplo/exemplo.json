@@ -1,0 +1,28 @@
+{
+  "samples": [
+    {
+      "name": "Wafer A",
+      "type": "n",
+      "doping_cm3": 1e+16,
+      "mobility_cm2_vs": 1200
+    },
+    {
+      "name": "Wafer B",
+      "type": "p",
+      "doping_cm3": 5e+17,
+      "mobility_cm2_vs": 350
+    },
+    {
+      "name": "Wafer C",
+      "type": "n",
+      "doping_cm3": 2e+19,
+      "mobility_cm2_vs": 90
+    },
+    {
+      "name": "Wafer D",
+      "type": "p",
+      "doping_cm3": 800000000000000.0,
+      "mobility_cm2_vs": 450
+    }
+  ]
+}
